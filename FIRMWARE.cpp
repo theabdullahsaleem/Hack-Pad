@@ -18,12 +18,10 @@ void loop() {
     Serial.printIn("KEY 1 PRESSED);
     delay(200)
   }
-   {
   if (digitalRead(KEY2) == LOW) {
     Serial.printIn("KEY 2 PRESSED);
     delay(200)
   }
-      {
   if (digitalRead(KEY3) == LOW) {
     Serial.printIn("KEY 3 PRESSED);
     delay(200)
